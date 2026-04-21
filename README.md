@@ -7,6 +7,11 @@ This script is strictly configured for the Adamas University Student Portal. Due
 
 ---
 
+### 📺 Video Demo
+https://drive.google.com/file/d/1n8fJNRiCvpT8705h0K7pxNlHdxs7Ykib/view?usp=sharing
+
+---
+
 ## Prerequisites
 
 * **Python 3.8 or higher**
